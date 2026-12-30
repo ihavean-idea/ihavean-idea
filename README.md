@@ -22,6 +22,9 @@ Across 36 article-periods, ridge regression beat the weekly baseline 33 times. B
 
 ## Open source
 
-- [`sktime` #12653](https://github.com/sktime/sktime/pull/12653) — Supports callable column selectors (such as `make_column_selector`) in `ColumnEnsembleTransformer` (fixes #3787).
-- [`sktime` #12541](https://github.com/sktime/sktime/pull/12541) — Proposes computing SAX breakpoints directly with SciPy’s standard normal quantile function, preserving the probability grid and binning logic.
-- [`sktime` #12605](https://github.com/sktime/sktime/pull/12605) — Preserves same-class estimators passed to `BaseBenchmark` as a list.
+- [`sktime` #12653](https://github.com/sktime/sktime/pull/12653) *(open)* — Supports callable column selectors (such as `make_column_selector`) in `ColumnEnsembleTransformer` (fixes #3787).
+- [`sktime` #12605](https://github.com/sktime/sktime/pull/12605) *(open)* — Preserves same-class estimators passed to `BaseBenchmark` as a list.
+- [`sktime` #12541](https://github.com/sktime/sktime/pull/12541) *(open)* — Proposes computing SAX breakpoints directly with SciPy’s standard normal quantile function, preserving the probability grid and binning logic.
+- [`rasbt/mlxtend` #1369](https://github.com/rasbt/mlxtend/pull/1369) *(open)* — Avoids integer overflow in permutation R² residuals.
+- [`rasbt/mlxtend` #1368](https://github.com/rasbt/mlxtend/pull/1368) *(open)* — Computes binary F1 directly from confusion matrix counts.
+- [`lvlanson/VeQ` #95 branch](https://github.com/ihavean-idea/VeQ/tree/fix/euclidean-nan-gradient) *(fork branch)* — Fixes `nan` gradient in `EuclideanDistance` at zero distance with double-`torch.where` guard and tests.
