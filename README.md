@@ -2,6 +2,8 @@
 
 I study Computer Science and Artificial Intelligence at IIIT Lucknow. I build tools for automated software repair and time series forecasting. In both, I’m interested in how to tell when a model’s answer is worth trusting.
 
+**[Portfolio](https://ranveer-hajari.vercel.app)** · [Portfolio source](https://github.com/ihavean-idea/portfolio) · [LinkedIn](https://www.linkedin.com/in/ranveer-hajari/) · [Codeforces (1282)](https://codeforces.com/profile/ranveerhajari) · [CodeChef (1543)](https://www.codechef.com/users/ranveer_hajari)
+
 ## Selected projects
 
 ### [RepoPilot](https://github.com/ihavean-idea/RepoPilot) · Python, Pyodide, Ollama
